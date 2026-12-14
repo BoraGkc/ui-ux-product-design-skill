@@ -6,6 +6,8 @@ Creators are identified as the authors or portfolio owners of the reviewed pages
 
 ## Michele Du
 
+The site was password-protected as of December 2026; lessons reflect the public version captured in mid-2026.
+
 - [Solve the Right Problem](https://micheledu.com/case-study/solve-right-problem)
 - [Visualize Data](https://micheledu.com/case-study/visualize-data)
 - [Fix Misuse](https://micheledu.com/case-study/fix-misuse)
@@ -20,7 +22,8 @@ Creators are identified as the authors or portfolio owners of the reviewed pages
 ## Amy La
 
 - [Untitled × Lyrics](https://amylalai.com/untitledlyrics-fromhome)
-- [Play](https://amylalai.com/play-case-study)
+- [Play](https://amylalai.com/play-case-study) (no longer available as of December 2026)
+- [Stitch](https://amylalai.com/stitch-fromhome/)
 
 ## Alex Chiu
 
@@ -30,7 +33,8 @@ Creators are identified as the authors or portfolio owners of the reviewed pages
 - [Layer Lint](https://mchiu.co.uk/case-studies/figma-plugin-layer-lint/)
 - [Agentic design system](https://mchiu.co.uk/case-studies/agentic-design-system/)
 - [Rayo design system](https://mchiu.co.uk/case-studies/rayo-design-system/)
-- [Rayo thumbnails](https://mchiu.co.uk/case-studies/figma-plugin-rayo-thumbnails/)
+- [Rayo thumbnails / Rayo Assets Plugin](https://mchiu.co.uk/case-studies/figma-plugin-rayo-thumbnails/)
+- [Rayo Labs Foundry, AI prototyping platform](https://mchiu.co.uk/case-studies/rayo-design-lab/)
 
 ## Jackson Ringger
 
@@ -46,6 +50,9 @@ Creators are identified as the authors or portfolio owners of the reviewed pages
 - [Next ecommerce returns reduction](https://www.joependlebury.com/work/next-ecommerce-ux-returns-reduction/)
 - [By Miles onboarding research](https://www.joependlebury.com/work/by-miles-onboarding-ux-research/)
 - [STERIS healthcare UX research](https://www.joependlebury.com/work/healthcare-ux-research-steris/)
+- [Next mobile navigation A/B tests](https://www.joependlebury.com/work/next-ecommerce-navigation-ux-research/)
+- [Founding a UX research function in fintech](https://www.joependlebury.com/work/founding-ux-research-function-fintech/)
+- [AI in UX research](https://www.joependlebury.com/ai-in-ux-strategy/)
 
 ## Nicole Roberts
 
@@ -57,11 +64,13 @@ Creators are identified as the authors or portfolio owners of the reviewed pages
 
 - [Centene recovery platform](https://nabauer.com/work/centene-recovery-platform)
 - [Designing systems at scale](https://nabauer.com/work/designing-systems-at-scale)
-- [Daily Noodle](https://nabauer.com/work/daily-noodle)
+- [Paper Boats](https://nabauer.com/work/paper-boats) (replaces Daily Noodle, whose URL now redirects here)
+- [Daily Noodle](https://nabauer.com/work/daily-noodle) (archived; lessons kept from the earlier public page)
 - [AI will revolutionize accessibility](https://nabauer.com/articles/ai-will-revolutionize-accessibility)
 - [How UX fits in an agile framework](https://nabauer.com/articles/how-ux-fits-in-an-agile-framework)
 - [Why build design systems](https://nabauer.com/articles/why-build-design-systems)
 - [Slicing](https://nabauer.com/articles/slicing)
+- [Lean UX](https://nabauer.com/lean-ux)
 
 ## Jacob Dilley
 
@@ -78,12 +87,13 @@ Creators are identified as the authors or portfolio owners of the reviewed pages
 
 ## Lawrence Zheng
 
-- [ICPSR search redesign](https://www.lawrencezheng.com/icpsr)
+- [ICPSR search redesign](https://www.lawrencezheng.com/icpsr-project) (moved from `/icpsr`; password-protected as of December 2026, lessons reflect the mid-2026 public version)
+- [3M M*Modal clinical AI review](https://www.lawrencezheng.com/3m)
 
 ## Bethany Heck
 
 - [The Eephus League](https://heckhouse.com/work/the-eephus-league/)
-- [Refining Reblogs at Tumblr](https://heckhouse.com/work/refining-reblogs-at-tumblr/)
+- [Modernizing Reblogs at Tumblr](https://heckhouse.com/work/refining-reblogs-at-tumblr/)
 - [Leading Design at Medium](https://heckhouse.com/work/medium/)
 - [Windsor, Font Review Journal](https://fontreviewjournal.com/windsor/)
 - [Microsoft Power BI](https://heckhouse.com/work/microsoft-power-bi-experience/)
@@ -97,6 +107,7 @@ Creators are identified as the authors or portfolio owners of the reviewed pages
 - [Dorfsman poster](https://heckhouse.com/work/dorfsman-poster/)
 - [Hive Works Branding](https://heckhouse.com/work/hive-works-branding/)
 - [Highway Fonts, Font Review Journal](https://fontreviewjournal.com/highway-fonts/)
+- [Untitled Sans, Font Review Journal](https://fontreviewjournal.com/untitled-sans/)
 
 ## Karolis Kosas
 
@@ -114,6 +125,35 @@ Creators are identified as the authors or portfolio owners of the reviewed pages
 - [The Standard](https://www.jonathanpatterson.com/product-design-project-4.html)
 - [MVP Made Easy](https://www.jonathanpatterson.com/product-design-project-5.html)
 
+## Onboarding and activation
+
+B2B and SaaS:
+
+- Ben Shih — [Lokalise onboarding redesign](https://www.benshih.design/case-study/onboarding)
+- Michael Joyce — [Formative teacher onboarding](https://www.whalepop.com/casestudy1)
+- Masaki Haruta — [Shisho Cloud trial setup rebuild (Japanese)](https://note.com/hrtnde/n/na1b2be0c4632)
+- Alberto Manassero, Rows — [Experimenting with questions and hints in onboarding](https://rows.com/blog/post/experimenting-with-questions-and-hints-in-the-user-onboarding)
+- Kate Syuma with Kyle Poyar — [The evolution of Miro's user onboarding](https://www.growthunhinged.com/p/the-evolution-of-miros-user-onboarding)
+
+Consumer mobile:
+
+- Janita Da-Costa — [The Guardian notification onboarding](https://janitadacosta.com/notification-onboarding)
+- Irrational Labs — [Headspace doubled course starts](https://irrationallabs.com/case-studies/headspace-doubled-course-starts/)
+- RevenueCat — [Everlove onboarding experiment](https://www.revenuecat.com/blog/growth/everlove-onboarding-experiment/)
+- Kate White — [Ellevest case study](https://happyplacesny.com/ellevest-case-study)
+- NetForemost — [Mobile app onboarding redesign](https://netforemost.com/resources/mobile-app-onboarding-redesign)
+- Plotline — [How Swiggy redefined its onboarding](https://newsletter.plotline.so/p/how-swiggy-redefined-its-onboarding)
+
+Trust-heavy onboarding:
+
+- Joseph Cooper — [Bó identity verification](https://josephacooper.github.io/case-studies/bo-identity.html)
+- Belindah Jones — [Commercial bank KYC portal](https://www.belindahjones.com/commercial-bank-know-your-customer-case-study)
+- Amy Lin, Amplitude — [AI chat box tests](https://amplitude.com/blog/ai-chat-box-tests)
+- Jacob Newman, Amplitude — [Default prompts and agent retention](https://amplitude.com/blog/default-prompts-agent-retention)
+- Microsoft Design — [Designing the first five minutes](https://microsoft.design/articles/designing-the-first-five-minutes/)
+- Nathan Ford — [Creative Market seller success](https://www.artequalswork.com/selected-problems/sellersuccess/)
+- Kyra Assaad — [Overpass onboarding redesign](https://www.kyraassaad.com/case-study/onboarding-redesign)
+
 ## Web delivery and accessibility
 
 - [Core Web Vitals workflows with Google tools](https://web.dev/articles/vitals-tools)
@@ -121,6 +161,13 @@ Creators are identified as the authors or portfolio owners of the reviewed pages
 - [Lazy-load offscreen iframes](https://web.dev/articles/iframe-lazy-loading)
 - [MDN: `aria-hidden`](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Attributes/aria-hidden)
 - [Chrome Lighthouse: `robots.txt` is not valid](https://developer.chrome.com/docs/lighthouse/seo/invalid-robots-txt)
+- [Web Vitals](https://web.dev/articles/vitals)
+- [Interaction to Next Paint](https://web.dev/articles/inp)
+- [Lighthouse 13 insight audits](https://developer.chrome.com/blog/lighthouse-13-0)
+- [MDN: `inert`](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Global_attributes/inert)
+- [MDN: `popover`](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Global_attributes/popover)
+- [Baseline](https://web.dev/baseline)
+- [WCAG 2.2](https://www.w3.org/TR/WCAG22/)
 
 ## Rights
 

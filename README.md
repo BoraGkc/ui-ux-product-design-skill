@@ -2,7 +2,7 @@
 
 A reusable skill for AI coding agents and multi-agent workflows. It supports product UI/UX reasoning, redesign, implementation, and validation, turning vague requests such as “make it nicer” into clearer product jobs, usable workflows, explicit states, accessible interactions, and verified product changes.
 
-The skill covers dashboards, expert tools, AI-assisted products, design systems, ecommerce and UGC, onboarding, healthcare and finance workflows, search and marketplaces, editorial products, sensitive mobile experiences, booking flows, security and IoT products, data visualization, accessibility, web performance, and production delivery quality.
+The skill covers dashboards, expert tools, AI-assisted products, design systems, ecommerce and UGC, onboarding and activation (SaaS, consumer mobile, KYC, AI first run, marketplace supply), healthcare and finance workflows, search and marketplaces, editorial products, sensitive mobile experiences, booking flows, security and IoT products, data visualization, accessibility, web performance, and production delivery quality.
 
 ## How it works
 
@@ -111,6 +111,8 @@ The reference library synthesizes product-design lessons from public case studie
 | Bethany Heck | [heckhouse.com](https://heckhouse.com/) |
 | Karolis Kosas | [karoliskosas.com](https://karoliskosas.com/) |
 | Jonathan Patterson | [jonathanpatterson.com](https://www.jonathanpatterson.com/) |
+
+The onboarding and activation reference also draws on public case studies by additional designers and product teams, listed under "Onboarding and activation" in SOURCES.md.
 
 See [SOURCES.md](SOURCES.md) for the complete case-study index.
 

@@ -66,6 +66,10 @@ Match the discovery model to the job:
 - Planned theatre booking: date flexibility, seat maps, price comparison, rich metadata.
 - Specific lookup: search, category, date, location, and venue filters.
 - Ticket ownership/on-site use: tickets and admission flows must be easy to find.
+- Build app and web for different intents instead of copying one to the other. YPlan kept the app for cheap, spontaneous bookings and built the web for planned, higher-price purchases with deeper filters and richer event detail.
+- Let navigation follow the lifecycle. When users struggled to save events and find their tickets, YPlan split discover, book, and use-on-site into separate tabs.
+
+Evidence on the page: web revenue grew from zero to about half of total revenue after the web was built for planned purchases.
 
 ### Separate filters from sorting by how users reason
 
@@ -88,6 +92,7 @@ For partner/supply-side tools:
 - Start with the simplest event setup that covers most cases.
 - Add vertical-specific complexity only after observing partners.
 - Prototype with real organizers using rough interactive flows.
+- Put at least one outlier concept in each prototype round. YPlan's winning date/ticket grid was the outlier among its prototypes and won because it was immediately clear.
 - Use visual overviews for date/time/ticket complexity.
 - Provide performance overview and ticket management on desktop and mobile.
 - Design access management for noisy, time-pressured entrance environments.
@@ -112,7 +117,8 @@ For showtime products:
 
 - Treat film pages and cinema pages as primary touchpoints.
 - Strip film/cinema metadata to essentials when the task is finding showtimes.
-- Use cards to group dense showtime information.
+- Treat a popularity-sorted default as a hypothesis. Cinema Club's popular-film list failed in interviews because nearly everyone searched by film or by cinema.
+- Group hundreds of daily showtimes into film cards or cinema cards, with a horizontal date picker and links between the two card types.
 - Default to distance when nearby attendance matters.
 - Offer alternative sorting for "soonest nearby," price, time, preferred chain, or favorite venue.
 - Let users save favorite cinemas because venue loyalty is a real behavior.
@@ -123,7 +129,7 @@ Cinema Club used favorite cinemas to personalize feeds, shortcuts, and notificat
 
 Good personalization inputs:
 
-- Favorite venues.
+- Favorite venues, sized to real behavior. Cinema Club users tend to favor about three cinemas, so a short favorites row with each venue's current films can sit at the top of the feed.
 - Saved films/events.
 - Past bookings.
 - Preferred time windows.
@@ -150,7 +156,7 @@ For retention and social planning:
 
 - Observe how users coordinate outside the app.
 - Make share artifacts useful in the destination context.
-- Encourage the first transaction when repeat behavior depends on it.
+- Encourage the first transaction when repeat behavior depends on it. Cinema Club used a 24-hour special-price countdown to speed up first bookings. Any urgency timer must be truthful: the deadline and discount are real, the offer does not reset or reappear to pressure people, and it never hides the total price or voucher limits. A fake or rolling timer is a dark pattern.
 - Test habit loops around weekly discovery or upcoming releases.
 
 ### Use curation as a product constraint
@@ -181,8 +187,8 @@ For portfolio, agency, or thought-leadership sites:
 If working from the captured pages or similar artifacts, inspect:
 
 - CUJO's tab architecture, threat/device/parental control cards, schedule controls, profile usage summaries, icon system, and design system components.
-- YPlan's web event pages, checkout flows, app navigation, filters/sorting, theatre seat maps, partner event setup, Trello-like ticket/date grid, and access management app.
-- Cinema Club's film/cinema architecture, showtime cards, date picker, favorite cinema shortcuts, price/distance visualization, voucher checkout, chat sharing, and retention experiments.
+- YPlan's web event pages, checkout flows, discover/book/use tab navigation, filters/sorting, theatre seat maps, partner event setup, Trello-like ticket/date grid, and access management app.
+- Cinema Club's film/cinema architecture, film and cinema showtime cards, date picker, favorite cinema shortcuts, price/distance visualization, voucher checkout, chat sharing, and retention experiments.
 - Rapt Studio's work/thought discovery and content maintenance patterns.
 - MUBI's limited-catalog positioning, social film network, mobile app, and TV/console app considerations.
 
@@ -198,4 +204,4 @@ When designing or reviewing these products, output:
 - Personalization inputs and privacy notes.
 - Community/reporting contribution model.
 - Design system components for cards, lists, schedules, filters, tickets, profiles, and status.
-- Metrics to validate: MAU, retention, conversion, checkout completion, setup completion, self-serve partner adoption, ticket scan speed, repeat booking, subscriber conversion, content discoverability, and support load.
+- Metrics to validate: MAU, retention, conversion, checkout completion, revenue share by channel, setup completion, self-serve partner adoption, ticket scan speed, repeat booking, subscriber conversion, content discoverability, and support load.

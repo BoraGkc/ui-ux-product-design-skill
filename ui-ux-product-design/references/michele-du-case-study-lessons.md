@@ -9,6 +9,8 @@ Source creator: [Michele Du](https://micheledu.com/). Original pages remain auth
 - Fix Misuse: https://micheledu.com/case-study/fix-misuse
 - Edge Case: https://micheledu.com/case-study/edge-case
 
+Provenance: as of Dec 2026, micheledu.com is password-protected, so these pages cannot be checked publicly. The lessons come from the earlier public version (archive copy of the homepage dated 2026-08-30; case pages archived May to July 2026). Edge Case could not be re-verified in the archive.
+
 ## Contents
 
 - How to use the case studies
@@ -67,6 +69,8 @@ Source: https://micheledu.com/case-study/visualize-data
 
 Data visualization in reports should make the message readable. Perfect proportional scaling and impressive graphic forms can be less useful than simpler encodings that support quick comparison.
 
+Decide first which job the chart has. Precise, scaled data visualization suits interactive dashboards where tooltips can carry detail. Story-first visualizing of data suits static reports, where nothing can rely on a tooltip.
+
 ### Design moves to reuse
 
 - Reduce ambiguous color families into distinct roles.
@@ -74,6 +78,9 @@ Data visualization in reports should make the message readable. Perfect proporti
 - Abbreviate large values in overview contexts.
 - Add trend indicators when direction is as important as the raw number.
 - Keep report pages scannable for both technical and non-technical readers.
+- If a bubble chart stays, use a few fixed size steps (S, M, L) instead of exact proportional areas, place bubbles so similar sizes do not cluster, print values inside the bubbles instead of a legend, and enlarge labels for high-impact numbers.
+- Cut the palette to a handful of high-contrast colors (the report went from 8 shades to 4).
+- Add an inline glossary, split into product-specific and industry terms, when reports get forwarded to executives or legal readers who may not know domain jargon.
 
 ### Visuals worth inspecting
 
@@ -89,6 +96,8 @@ Data visualization in reports should make the message readable. Perfect proporti
 - Users must compare area, trapezoid width, or decorative forms instead of aligned lengths.
 - Exact numbers dominate where abbreviated values would be more legible.
 - Static report visuals look impressive but slow comprehension.
+- A static report depends on hover or tooltips to explain values or terms.
+- Brand-color rules force near-identical shades of one hue (for example blue-violet purples) to carry different meanings.
 
 ## Case 3: Fix Misuse
 
@@ -106,6 +115,9 @@ Repeated misuse is often a control-design failure, not a user-reading failure. I
 - Provide inline correction and a route to the right tool when the entered data belongs elsewhere.
 - Move promotional messaging away from the main task flow.
 - Set the default tool to match the most common first-time user intent.
+- Rule out the usual weak fixes before adding text: longer instructions add words, not clarity; silent auto-trimming fixes the symptom but teaches nothing; error pop-ups interrupt the task.
+- Put optional help behind a small on-demand trigger (a "?" icon) next to a field whose shape already shows the expected format, so the interface teaches without lecturing.
+- Make a reminder its own step before the main action, and move trial or upgrade prompts to the results page.
 
 ### Visuals worth inspecting
 
@@ -123,6 +135,9 @@ Repeated misuse is often a control-design failure, not a user-reading failure. I
 - Promotional copy competes with task instructions.
 - The default tab is optimized for the product's internal category, not the user's intent.
 - The UI accepts a common wrong input and only complains after submission.
+- The UI quietly rewrites a wrong input, so users never learn the difference between the two concepts.
+
+Evidence on the page: about 13% of app users and 80 to 90% of web visitors misused domain monitoring (the page gives both figures for web). Typical errors were pasting a full phishing URL or typing `www.` before the domain. After the redesign, errors fell to nearly 0%, with none in a half-month sample; the page also reports more free-to-premium upgrades.
 
 ## Case 4: Edge Case
 

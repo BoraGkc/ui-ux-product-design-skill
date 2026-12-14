@@ -75,6 +75,8 @@ Add permission, offline, conflict, or expiry states when the workflow can encoun
 
 ### Accessibility baseline
 
+The baseline follows WCAG 2.2 AA.
+
 | Check | Baseline |
 | --- | --- |
 | Text contrast | `4.5:1`; `3:1` for large text |
@@ -83,6 +85,9 @@ Add permission, offline, conflict, or expiry states when the workflow can encoun
 | Keyboard | Logical order, operable controls, no trap, restored focus |
 | Reflow | No two-dimensional scrolling at `320` CSS px except content that requires it |
 | Motion | Preserve meaning with `prefers-reduced-motion` enabled |
+| Forms and sign-in | Do not require re-entering known data; no cognitive test to sign in; allow paste and password managers |
+| Help | Keep help mechanisms in a consistent location across pages |
+| Dragging | Provide a single-pointer alternative to every drag |
 
 ## Make hierarchy do work
 
@@ -116,6 +121,7 @@ Choose at most one signature motion pattern and a small set of functional transi
 - Keep feedback immediate and transitions short enough not to delay work.
 - Avoid bounce, scattered entrance effects, or motion that exists only to look advanced.
 - Respect `prefers-reduced-motion` and ensure the task remains understandable without animation.
+- Prefer native view transitions or scroll-driven animations over animation packages when the project's Baseline target allows; feature-detect and keep a static fallback.
 
 ## Critique before finishing
 
