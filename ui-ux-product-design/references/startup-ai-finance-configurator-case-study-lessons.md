@@ -46,6 +46,8 @@ Use constrained prompts when:
 
 Keep an escape hatch for free text, but do not make open writing the only path.
 
+Evidence on the page: Light Dropper reports roughly a 300% rise in feedback volume after switching from the open form to predefined questions.
+
 ### Balance user requests with behavioral evidence
 
 Requested features are not always used after shipping. Treat direct feedback as one signal beside analytics, observed behavior, business risk, and expert judgment.
@@ -71,6 +73,8 @@ For financial CRM and mortgage workflows:
 - Keep help content adjacent to confusing terms or forms.
 - Attach chat, documents, metadata, and activity transcripts to the object they discuss.
 - Make compliance, accessibility, consumer protection, and fair-lending constraints visible early in design decisions.
+- Ship a contained quick win first (Loan Origent handed a redesigned login to engineering) and defer the complex task architecture to a documented later phase.
+- Label industry benchmarks separately from project results. Loan Origent's ROI and conversion figures are benchmarks, and the case study says so; do the same in any deliverable.
 
 ### Design task hierarchy for emotional load
 
@@ -94,7 +98,7 @@ For science or deep-tech sites:
 - Use real artifacts or domain imagery when possible.
 - Make the technology legible without dumping all technical detail.
 - Balance emotional urgency with institutional confidence.
-- Prepare to pivot visual direction quickly if the public landscape changes.
+- Prepare to pivot visual direction quickly if the public landscape changes. When a late pivot is forced, confine it to the hero so the rest of the build stands, as Earth Fire Alliance did.
 - Keep the released design distinct enough to avoid seeming derivative.
 
 ### Treat 3D and configurator controls as utilities
@@ -157,8 +161,8 @@ Design for:
 - Positive interaction patterns without suppressing meaningful feedback.
 - Trust-building badges tied to verifiable or useful actions.
 - Clear distinction between contributors, experts, and learners.
-- Adoption flows that turn inspiration into an actionable habit or routine.
-- Monetization gates that do not make trust feel pay-to-win.
+- One-tap adoption that turns another user's habit, routine, or mindset into the user's own.
+- Monetization gates that do not make trust feel pay-to-win. The Standard unlocks profile creation and monetization at reputation levels; tie those levels to verifiable actions and show the threshold.
 - Accessibility and inclusive defaults from the first MVP.
 
 ## Visuals Worth Inspecting

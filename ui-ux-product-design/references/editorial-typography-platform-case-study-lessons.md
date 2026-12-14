@@ -7,7 +7,7 @@ Source creator: [Bethany Heck](https://heckhouse.com/). Original pages remain au
 Sources reviewed:
 
 - The Eephus League: https://heckhouse.com/work/the-eephus-league/
-- Refining Reblogs at Tumblr: https://heckhouse.com/work/refining-reblogs-at-tumblr/
+- Modernizing Reblogs at Tumblr: https://heckhouse.com/work/refining-reblogs-at-tumblr/
 - Leading Design at Medium: https://heckhouse.com/work/medium/
 - Windsor, Font Review Journal: https://fontreviewjournal.com/windsor/
 - Microsoft Power BI: https://heckhouse.com/work/microsoft-power-bi-experience/
@@ -21,6 +21,7 @@ Sources reviewed:
 - Dorfsman poster: https://heckhouse.com/work/dorfsman-poster/
 - Hive Works Branding: https://heckhouse.com/work/hive-works-branding/
 - Highway Fonts, Font Review Journal: https://fontreviewjournal.com/highway-fonts/
+- Untitled Sans, Font Review Journal: https://fontreviewjournal.com/untitled-sans/
 
 ## Contents
 
@@ -53,6 +54,7 @@ Design for:
 - Author/story identity that stays attached without wasting first-screen space.
 - Exhaustive edge-case matrices for story headers, subtitles, images, paywall/status markers, and absent media.
 - Clear separation between editing content and managing story context.
+- A check for chrome stacking: once the content area is protected, each new status, meter, author, or navigation element tends to pile up above or below it and push the work down. Fold chrome inline or show it only when the content needs it instead of adding another layer.
 
 ### Simplify editorial hierarchy when richness reduces comprehension
 
@@ -64,6 +66,7 @@ Use fewer presentation types when:
 - A module contains several stories with unclear priority.
 - The design needs to scan quickly on a homepage or feed.
 - Production complexity creates uneven quality.
+- One variant clearly underperforms. Medium dropped image-less stories from the feature module because they did worse than stories with art.
 
 ### Turn social metadata into navigable structure
 
@@ -75,7 +78,12 @@ Useful patterns:
 - Surface high-quality interactions instead of only low-effort counts.
 - Preserve the expressive context of tags, comments, and branches.
 - Use nesting and labels to show conversational lineage.
-- Test changes around sacred community features with both sentiment and behavior metrics.
+- Before redesigning a beloved feature, name the behavior metrics the change should move (Tumblr picked Notes view opens, reblogs per user, and replies per user) and treat keeping the feature's spirit as an explicit constraint.
+- Count separating activity types as an accessibility gain, not only a navigation one. Testers with ADHD said split activity types reduced their cognitive load.
+- Keep filters secondary when only a few people use them but those people value them highly.
+- Plan for the redesign to create new surfaces. Tumblr added more surfaces after launch, based on how people responded.
+
+Evidence on the page: the hypothesis was tied to named metrics before design started, and the page reports double-digit increases in those target metrics.
 
 ### Build design systems that teach decisions, not only components
 
@@ -88,6 +96,7 @@ Include:
 - Macro patterns for full-screen layouts, not only atoms.
 - Redlines or specs for dense components.
 - Wireframe kits that are accurate enough for product discussion but visually unfinished enough to prevent premature sign-off.
+- Fewer behavior variants, not only fewer visual ones. Power BI merged four toast auto-dismiss timer options into a consolidated set, which made feedback predictable and cut development work. Remove options users cannot tell apart.
 
 ### Defend chrome with comparative evidence
 
@@ -100,6 +109,9 @@ For dense expert software:
 - Separate data wells, formatting controls, object controls, and global controls.
 - Avoid mixing too many interaction types in one pane.
 - Make contextual panes optional when possible.
+- In narrow panes, stack labels above values instead of truncating them.
+- Keep important controls in stable places. Power BI controls that appeared and disappeared with selection hid formatting from people who needed it.
+- For conditional formatting, support both threshold rules (the colour changes when a value crosses a limit) and fixed entity colours (one category or brand keeps the same colour in every visual).
 
 ### Organize product teams around user activity
 
@@ -148,6 +160,17 @@ Rules to define:
 - How art direction cascades from a collection to individual stories.
 - How captions, citations, and references attach to visuals.
 
+### Give authors a constrained block system
+
+The Font Review Journal is built from a small set of blocks. A block is either a full-width image or a text section in the right column, and the left slot beside the text holds one image, a slideshow, or nothing, aligned top, middle, or bottom. The author gets varied, natural-looking layouts without being able to break the system.
+
+For CMS and editor design:
+
+- Offer a handful of block types with a few placement options rather than free layout.
+- Make the optional slot truly optional so text-only passages still look intentional.
+- Pair the block grammar with a fixed section order for recurring long-form content.
+- Anchor citations and image credits to the blocks they describe.
+
 ### Use typography criticism as product judgment
 
 Font Review Journal's structure is a model for evaluating visual choices with precision: history, formal traits, strengths, quirks, notable details, real-world usage, and citations. This can improve product UI reviews by making visual feedback specific instead of taste-based.
@@ -159,6 +182,7 @@ When reviewing typography or visual identity, describe:
 - Formal traits: x-height, width, weight, contrast, aperture, counters, rhythm, terminals.
 - Voice: institutional, playful, literary, technical, utilitarian, expressive.
 - Risks: too distinctive for small UI, too neutral for brand, poor numerals, weak punctuation, bad spacing, limited weights/styles.
+- Neutrality as a deliberate choice: a plain UI sans such as Untitled Sans can beat a system default because it has a full weight range and calm numerals. Judge a neutral face on those properties at the sizes in use, not on whether it is the default.
 
 ### Let identity systems evolve around durable spirit
 
@@ -191,7 +215,7 @@ If working from the captured pages or similar materials, inspect:
 - Medium top-of-story author/status/header configurations, feature modules, collections, and art-direction systems.
 - Power BI style-guide pages, pane/ribbon layouts, field list iterations, and type-as-IA examples.
 - Vox Media brand guideposts, mobile card headers, bookend navigation, and image-less story treatments.
-- Font Review Journal's two-column article structure, image citation anchors, notable glyph sections, and specimen layouts.
+- Font Review Journal's two-column article structure, block layouts with the optional side slot, image citation anchors, notable glyph sections, and specimen layouts.
 - Eephus League scorebooks, shop/editorial evolution, magazine pacing, and brand applications.
 - Fontacular, Hive Works, Dorfsman, Gundam, Windsor, Maelstrom, and Highway Fonts as examples of type-led visual identity and formal critique.
 

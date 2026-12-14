@@ -45,10 +45,12 @@ AI summaries should reduce cognitive load without replacing shopper judgment. Wa
 
 - Use AI where shoppers face dense item details, scattered review themes, and decision fatigue.
 - Separate summary types by job: item snapshot, technical details, reviews summary, aspect summary, and filtered review drill-down.
-- Label AI-generated content clearly and explain what corpus it summarizes.
+- Label AI-generated content clearly and explain what corpus it summarizes. Testing showed shoppers read an unlabeled review summary as a single review, so mark it as AI and as aggregated across all N reviews.
+- Prefer curated picks and structured, icon-backed specs over opaque scores; a percentage-match score was removed after testing.
+- Skip marketing-style overview prose in AI modules; shoppers passed over it as advertising.
 - Link summaries to full item details, specifications, ratings, and original reviews so users can verify.
 - Treat trust reactions as part of the design surface: authenticity, accuracy, ethics, privacy, and employee concerns may all shape adoption.
-- Align AI modules with the design system while giving them a recognizable identity.
+- Align AI modules with the design system while giving them a recognizable identity; choose familiar styling over bold or gamified treatments when trust is the barrier.
 - Build with accessibility, legal, analytics, data science, data operations, and engineering from the start when AI content scales across commerce.
 
 ### Visuals worth inspecting
@@ -65,6 +67,9 @@ AI summaries should reduce cognitive load without replacing shopper judgment. Wa
 - Users cannot tell whether a summary covers one review, all reviews, or product specs.
 - The summary improves speed but removes the verification path that creates confidence.
 - The AI module is visually novel but inconsistent with the rest of the commerce system.
+- No feedback, correction, or hallucination path is defined. The source does not describe one, so ask for it rather than assume it exists.
+
+Evidence on the page: about +2.6% add-to-cart per visitor, +1.1% new-buyer conversion, and -1.8% cart removals. The page also lists conflicting figures, so treat these as directional.
 
 ## Case 2: Reviewer profile
 
@@ -76,11 +81,14 @@ People contribute more when they can see their work, status, and impact. The rev
 
 ### Design moves to reuse
 
+- Start from a measured contribution gap and its drivers: ease of submission, awareness of the goal, and recognition of contribution.
 - Centralize review management instead of scattering entry points behind past orders, product pages, emails, and prompts.
 - Show users what happened to their reviews: pending, posted, helpful votes, views, and influence.
 - Use contribution dashboards to make social proof reciprocal; reviews help shoppers, and reviewers should see that help.
 - Test motivation mechanics instead of assuming gamification works. Points, badges, status, and impact modules create different mental models.
-- Prefer simple, intuitive progression when users find badge systems noisy or unclear.
+- Prefer simple, intuitive progression when users find badge systems noisy or unclear; testers preferred points over badges.
+- Keep backup reward options ready (no status, earned title, helpfulness title, leaderboard) in case points or levels are vetoed by other company priorities.
+- Send periodic impact updates by push and email so contribution keeps feeling seen.
 - Connect reviewer profile work with adjacent programs, such as sampling or incentivized review programs, so users see one coherent experience.
 - Launch the core centralized hub when time is tight, then add richer impact or gamification modules after learning from real usage.
 
@@ -99,6 +107,9 @@ People contribute more when they can see their work, status, and impact. The rev
 - Review entry points exist but are buried in places users do not naturally revisit.
 - Gamification adds badges or levels without explaining benefits or impact.
 - Multiple contribution programs compete in the same account area with different rules.
+- Decision-makers join after reward mechanics are tested and force a late pivot.
+
+Evidence on the page: a baseline submission rate of 1 to 2% against a 5 to 6% benchmark, then roughly +1K reviews a week after launch without promotional campaigns. The page maps some figures to labels ambiguously, so cite with care.
 
 ## Case 3: Scalable review template
 
@@ -112,10 +123,11 @@ Review forms should collect richer, item-specific feedback without increasing pe
 
 - Define which review inputs are truly critical before adding fields.
 - Balance business data needs with user effort, comfort, and willingness to complete.
-- Make sensitive or personal fields optional and explain their value when needed.
+- Make sensitive or personal fields optional and justify them by user value, such as apparel height and weight powering fit guidance for other shoppers.
 - Group related inputs to reduce cognitive load and capture high-value information early.
 - Compare structural patterns: single page, accordion, wizard, and hybrid flows.
-- Use progress, previews, autosave, quick edits, and a positive first step to reduce uncertainty.
+- Randomize prototype order when comparing patterns. When results stay close, combine the strengths into a hybrid instead of forcing a winner.
+- Use progress, previews, autosave, collapsed summaries for quick edits, sticky bottom actions, simplest questions first, and a required first step to reduce uncertainty.
 - Support category-specific customization inside a consistent cross-vertical template.
 - Let users contribute at different levels of detail instead of forcing every reviewer through the longest path.
 
@@ -134,6 +146,9 @@ Review forms should collect richer, item-specific feedback without increasing pe
 - Required fields create drop-off before the most important feedback is captured.
 - Detailed data collection ignores user comfort, especially around personal attributes.
 - A form optimizes business insight at the expense of reviewer agency and completion.
+- A rushed platform launch leaves a generic form behind with no plan to restore category-specific questions.
+
+Evidence on the page: two unmoderated rounds with 38 participants and randomized order; round 1 favored the wizard for clarity and the accordion for speed, round 2 was close and showed order bias, so the team shipped a hybrid. Reported gains were modest, about +1% each for coverage and depth, completion, and reviews with text.
 
 ## Combined heuristics
 

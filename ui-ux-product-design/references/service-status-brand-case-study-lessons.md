@@ -13,6 +13,8 @@ Sources:
 - Springville Museum of Art: https://chaachiedesigns.framer.website/springville-moa
 - Interval: https://chaachiedesigns.framer.website/interval
 
+Provenance note: as of December 2026 the Leland, Springville Museum of Art, and Interval pages contain mostly overview text. Lessons for those cases are inferred from visuals and general heuristics rather than documented process or outcomes; weigh them accordingly.
+
 ## Contents
 
 - How to use these case studies
@@ -53,6 +55,8 @@ AI products work best when features reinforce a behavior loop. Restore is not ju
 - Turn passive content storage into active recall, review, connection-making, and comprehension.
 - Make AI output actionable inside the user's routine rather than a detached novelty feature.
 - Validate demand before overbuilding: prototype, test interest, ask willingness-to-pay, and use early metrics to shape the MVP.
+- Prefer active recall over rereading: generate cards that test meaning instead of repeating highlights, scheduled with spaced repetition that adapts to answers.
+- Report interest and willingness-to-pay as distributions with sample size; prototype interest is not retention evidence.
 
 ### Visuals worth inspecting
 
@@ -66,6 +70,7 @@ AI products work best when features reinforce a behavior loop. Restore is not ju
 - The product collects notes, highlights, or saved items but does not help users revisit or apply them.
 - AI features summarize content without creating a loop of practice, retrieval, or decision-making.
 - A learning app optimizes for quantity captured instead of comprehension gained.
+- Validation metrics appear without sample size, or interest scores are treated as proof of learning.
 
 ## Case 2: Project MOA
 
@@ -83,6 +88,9 @@ High-stakes systems need decision support, not just access to tools. Project MOA
 - Replace fragmented tools with spaces, panels, maps, and task lists organized around role and situation.
 - Put decision support next to the moment of action, especially when time and safety matter.
 - Prioritize onboarding, cognitive load, communication, and burnout as legitimate product outcomes.
+- Replace guidance buried in long reference documents with just-in-time suggestions at the decision point.
+- Map issues spatially; selecting a flagged item should open a close-up with a briefing and candidate actions.
+- Borrow familiar consumer-software conventions to shorten expert onboarding.
 
 ### Visuals worth inspecting
 
@@ -98,6 +106,8 @@ High-stakes systems need decision support, not just access to tools. Project MOA
 - Critical guidance lives in PDFs, policy documents, or other systems outside the workflow.
 - Notification design tells users that something happened without clarifying priority or next action.
 - A high-stakes workspace modernizes styling while preserving cognitive overload.
+
+Status note: the page presents onboarding, cognitive-load, and burnout benefits as projections, and reports no usability testing of the mockups. Treat it as a concept and method reference.
 
 ## Case 3: Breeze Flight Status
 
@@ -115,6 +125,9 @@ Status pages should reduce anxiety immediately. Breeze's flight-status redesign 
 - Distinguish result types clearly, especially when direct flights, departing flights, and related trips could look similar.
 - Use cards, color, spacing, and labels to support scanning, but back color with readable text.
 - Test prototypes with real users and iterate on observed confusion rather than internal preference.
+- Keep recent searches visible instead of hiding them behind a tab.
+- Plan notifications and partner-operated flights as future states in the status model.
+- Test earlier; late testing let confusion between direct and departing cards persist.
 
 ### Visuals worth inspecting
 
@@ -130,6 +143,7 @@ Status pages should reduce anxiety immediately. Breeze's flight-status redesign 
 - Status colors are present but labels, hierarchy, or contrast remain weak.
 - Mobile users have to scroll below the fold to see the result of their own search.
 - Cards are visually blended into the background, making separate options hard to distinguish.
+- Competitor patterns to avoid: light low-weight text, too many status colors, sparse dated layouts, and cluttered misaligned blocks.
 
 ## Case 4: Leland
 

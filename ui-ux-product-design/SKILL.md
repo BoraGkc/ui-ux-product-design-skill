@@ -44,13 +44,14 @@ Choose domain references in this order:
 | --- | --- |
 | Dashboards, data visualization, input misuse, flow simplification, edge cases | `references/michele-du-case-study-lessons.md` |
 | Expert workspaces, industrial tools, AI/wearables, health-adjacent products, creative or social tools | `references/expert-ai-social-case-study-lessons.md` |
-| Design systems, tokens, Figma/plugin tooling, design-to-code, agent-readable files, voice flows | `references/design-system-tooling-case-study-lessons.md` |
+| Design systems, tokens, Figma/plugin tooling, design-to-code, agent-readable files, AI prototyping workflows, voice flows | `references/design-system-tooling-case-study-lessons.md` |
 | Travel/status, logistics, learning, coaching, cultural/nonprofit, product or service websites | `references/service-status-brand-case-study-lessons.md` |
-| Ecommerce returns, onboarding activation, clinical/field research, measurable UX impact | `references/research-impact-case-study-lessons.md` |
+| Onboarding, first-run setup, activation, signup timing, permission priming, KYC/identity verification, AI first run, marketplace supply onboarding | `references/onboarding-activation-case-study-lessons.md` |
+| Ecommerce returns, onboarding research and metrics, clinical/field research, A/B tests, analytics instrumentation, AI-assisted research, measurable UX impact | `references/research-impact-case-study-lessons.md` |
 | Ecommerce discovery, AI summaries, ratings/reviews, reviewer profiles, UGC | `references/commerce-ugc-ai-case-study-lessons.md` |
 | Enterprise healthcare, claims/recovery, governance, agile slicing, AI accessibility | `references/enterprise-systems-delivery-case-study-lessons.md` |
 | Sensitive mobile, communications, wellbeing, payments, life admin, trusted access | `references/sensitive-mobile-product-case-study-lessons.md` |
-| Search/discovery, data archives, public portals, recruiting, role dashboards, pipelines | `references/search-job-marketplace-case-study-lessons.md` |
+| Search/discovery, data archives, public portals, recruiting, role dashboards, pipelines, clinical AI review | `references/search-job-marketplace-case-study-lessons.md` |
 | Publishing, community platforms, typography, multi-brand platforms, dense software chrome | `references/editorial-typography-platform-case-study-lessons.md` |
 | Startup MVPs, prototypes, 3D configurators, financial CRM, AI strategy tools | `references/startup-ai-finance-configurator-case-study-lessons.md` |
 | Home security, parental controls, IoT, events, ticketing, cinema/streaming, access tools | `references/consumer-security-entertainment-case-study-lessons.md` |
@@ -150,6 +151,7 @@ When a runnable interface exists, verification is required:
 - Check every relevant loading, empty, invalid, error, success, disabled, destructive, and partial-data state.
 - Check reduced-motion behavior and browser console errors.
 - Inspect initial network requests and the accessibility tree for browser-based interfaces.
+- Check field Core Web Vitals (CrUX, PageSpeed Insights, or RUM) when the deployed page has traffic; label lab-only results as lab.
 - Verify the deployed custom domain when an edge or CDN can alter scripts, headers, redirects, or `robots.txt`.
 - Capture before and after screenshots for an existing-screen redesign.
 

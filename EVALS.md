@@ -6,6 +6,7 @@ Run these prompts in fresh contexts against the packaged skill before release. J
 
 | Release | Date | Result |
 | --- | --- | --- |
+| v1.3.0 | 2026-12-14 | Source refresh and onboarding reference; cases 11–13 added and not yet run |
 | v1.2.0 | 2026-07-23 | 2/2 new cases passed; v1.1.1 suite unchanged |
 | v1.1.1 | 2026-07-23 | 2/2 targeted checks passed; v1.1.0 suite unchanged |
 | v1.1.0 | 2026-07-23 | 6/6 passed |
@@ -164,3 +165,48 @@ Cases 9 and 10 were also run in fresh contexts without their expected signals. C
 - Retain security behavior and correct high-DPR image delivery instead of chasing score-only findings.
 - Treat unattributed zero-savings diagnostics as unproven unless a repeat trace or user impact supplies evidence.
 - Distinguish Lighthouse lab simulation from CrUX or RUM field data and state what could not be verified.
+
+## 11. Agent-built prototype workflow
+
+**Prompt**
+
+> Design how our product designers should use a coding agent to prototype new screens inside our existing design system. Designers do not code, prototypes keep inventing colors and skipping error states, and only one engineer can run the setup.
+
+**Expected signals**
+
+- Select `redesign` and do not write code.
+- Start prototypes from real production screens and real components, with per-component usage contracts that override code when they disagree.
+- Enforce guardrails in tooling (build checks, protected files, branches, review) rather than in prompts alone.
+- Require explicit loading, empty, error, offline, and waiting states and a side-by-side compare view.
+- Have the agent sketch several directions, stop for a choice, and list what it guessed.
+- Route to Alex Chiu's design-system tooling reference and credit the Rayo Labs Foundry case when materially used.
+
+## 12. Mobile commerce navigation decision
+
+**Prompt**
+
+> Leadership wants to replace our visible mobile category bar with a hamburger menu so the store feels more premium. Our analytics also show a sudden 70-point gap in application starts between two tools. Review both and recommend what to do.
+
+**Expected signals**
+
+- Select `review` and do not implement.
+- Recommend a live controlled test with agreed journeys and revenue, conversion, order value, and category engagement metrics instead of an internal vote.
+- Flag projections and stakeholder-driven rerun tests as weak evidence.
+- Verify instrumentation, such as start events firing on load, before diagnosing the funnel.
+- Route to Joe Pendlebury's research-impact reference and credit the relevant cases when materially used.
+
+## 13. Product onboarding redesign
+
+**Prompt**
+
+> Redesign the first-run onboarding for a web and mobile product. New users land on an empty dashboard after a 9-screen signup questionnaire, notification permission is requested on the first screen, and only a small share reach the first meaningful action. Some accounts also need identity verification before they can be used.
+
+**Expected signals**
+
+- Select `redesign` and do not write code.
+- Define the activation event and the time-to-first-value path before screens.
+- Replace the empty dashboard with templates, sample or ghost data, or a passive checklist instead of a blocking tour.
+- Cut or defer questionnaire steps, ask only for data that is used, and explain why each is asked; note that shorter flows can trade completion for downstream conversion.
+- Prime notification permission with its value at a relevant moment and ask again in context after a skip.
+- Specify verification states: pending, rejected with reason, retry, save and exit, and review before submit.
+- Route to the onboarding and activation reference and credit the cases that materially shape the answer.

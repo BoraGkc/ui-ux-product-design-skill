@@ -24,6 +24,8 @@ Sources:
 
 Use these as product-posture and interaction-system references. The case studies are concise, so reuse their repeated pattern rather than treating them as deep research reports: define the product challenge, reduce friction without removing nuance, map core journeys, clarify priorities, and build a system of screens, states, and reusable patterns.
 
+Provenance: the Ahoy, Shrub, and Ensembl pages share a generic template with one project-specific sentence each and report no metrics. Their domain-specific design moves and red flags below are this skill's inferred applications, not reported project decisions. SafeKeep is the only case with specific scope and metrics.
+
 Inspect visuals that show:
 
 - Mobile-first hero screens and app previews.
@@ -111,13 +113,15 @@ Life-admin products are trust products. SafeKeep asked users to store documents,
 - Make search and update flows prominent because stored information loses value when it becomes stale.
 - Treat trusted contacts and future access as permissioned workflows with clear states, invitations, confirmations, and revocation.
 - Use onboarding to build confidence gradually, not to demand every sensitive detail upfront.
-- Connect product UX with support, email journeys, and feedback loops; SafeKeep reported improved onboarding completion, fewer support requests, and higher engagement after product and growth improvements.
+- Treat support processes, customer feedback, growth experiments, and email journeys as part of the product surface, alongside onboarding, documents, trusted contacts, reminders, and legacy access.
 
 ### Red flags to catch
 
 - The app asks for important life information before users understand security, access, and control.
 - Document storage is easy, but retrieval, reminders, updates, and trusted sharing are unclear.
 - Legacy or family workflows are buried as settings instead of treated as core trust moments.
+
+Evidence on the page: product and growth improvements together are reported as +18% onboarding completion, -21% support requests, and +29% engagement, not attributed to any single change.
 
 ## Combined heuristics
 

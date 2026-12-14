@@ -9,6 +9,9 @@ Sources:
 - Next ecommerce returns reduction: https://www.joependlebury.com/work/next-ecommerce-ux-returns-reduction/
 - By Miles onboarding research: https://www.joependlebury.com/work/by-miles-onboarding-ux-research/
 - STERIS healthcare UX research: https://www.joependlebury.com/work/healthcare-ux-research-steris/
+- Next mobile navigation A/B tests: https://www.joependlebury.com/work/next-ecommerce-navigation-ux-research/
+- Founding a UX research function in fintech: https://www.joependlebury.com/work/founding-ux-research-function-fintech/
+- AI in UX research (article): https://www.joependlebury.com/ai-in-ux-strategy/
 
 ## Contents
 
@@ -16,6 +19,8 @@ Sources:
 - Case 1: Next ecommerce returns reduction
 - Case 2: By Miles onboarding activation
 - Case 3: STERIS healthcare field research
+- Case 4: Next mobile navigation A/B tests
+- Case 5: Founding a research function
 - Combined heuristics
 
 ## How to use these case studies
@@ -54,6 +59,9 @@ Returns are often a confidence problem before they are a logistics problem. In t
 - Make fit guidance, measurement help, model/body context, and size confidence central to the buying journey.
 - Prioritize low-effort, high-confidence fixes first, then keep the broader roadmap visible.
 - Separate fast engagement results from slower returns behavior when reporting impact.
+- Look for compensating behavior in order data, such as buying two sizes of one item, as direct evidence of a confidence gap.
+- Treat near-zero use of an existing help tool as a placement and discoverability problem before a content problem.
+- Consider outfit or bundle completion as a confidence and returns lever, not only an upsell.
 
 ### Visuals worth inspecting
 
@@ -70,6 +78,7 @@ Returns are often a confidence problem before they are a logistics problem. In t
 - Fit/size support exists but is buried outside the user's natural scanning path.
 - A category page assumes browsing behavior when users arrive with a specific purchase mission.
 - The success story overclaims causality when the result was not isolated through controlled testing.
+- The interview sample is too narrow for a variable that differs by person, such as body type, occasion, or price point.
 
 ## Case 2: By Miles onboarding activation
 
@@ -89,6 +98,11 @@ Onboarding abandonment can be a service confidence problem, not just an app-scre
 - Design progress states around transparency: current state, what is being checked, expected timing, success, failure, and troubleshooting.
 - Give users self-serve guidance first and human support as a clear fallback.
 - Treat onboarding as a measurable system that continues after one release.
+- Show proof of success in the user's own world, such as the device's live location on a map, rather than only a checkmark.
+- Name waiting states for what is happening, such as "Connecting…", instead of vague reassurance.
+- Count pre-task screens as a drop-off driver and cut them before the first meaningful step.
+- Offer live human help as a last-resort fallback after self-serve guidance.
+- Release onboarding changes incrementally and track confidence over time.
 
 ### Visuals worth inspecting
 
@@ -107,6 +121,10 @@ Onboarding abandonment can be a service confidence problem, not just an app-scre
 - Packaging, email, app copy, and support teams use inconsistent language.
 - Out-of-hours or failed-state support is treated as an edge case even though it shapes trust.
 - The team measures screen completion but not support burden, cancellation, or longer confidence.
+- Packaging or marketing promises a setup time the real environment cannot meet.
+- Support has no out-of-hours cover or unexplained pauses.
+
+Report mixed outcomes honestly: the page shows lower abandonment and fewer support requests quarter on quarter, but cancellations flat year on year.
 
 ## Case 3: STERIS healthcare field research
 
@@ -126,6 +144,7 @@ Clinical workflow design must reveal urgency, risk, and priority at a glance. In
 - Explore multiple low-fidelity structures before committing: now/next/soon columns, live tiles, swimlanes, filters, and priority locks.
 - Root design principles in field evidence before moving to high fidelity or implementation.
 - Validate discovery directions with the same users and environments before treating them as solved.
+- Order the at-a-glance hierarchy as urgency, status, backlog, then exceptions.
 
 ### Visuals worth inspecting
 
@@ -144,6 +163,56 @@ Clinical workflow design must reveal urgency, risk, and priority at a glance. In
 - Research interrupts high-risk work instead of adapting to the environment.
 - Design direction is accepted before being tested under realistic operational load.
 - High-fidelity UI begins before system dependencies and data inputs are understood.
+
+Status note: the page describes the direction as aligned with stakeholders but not yet validated in the field. Cite it as a method reference, not a proven outcome.
+
+## Case 4: Next mobile navigation A/B tests
+
+Source: https://www.joependlebury.com/work/next-ecommerce-navigation-ux-research/
+
+### Core lesson
+
+Hiding primary categories behind a menu to look premium can cost discovery and revenue. Settle revenue-critical navigation debates with live controlled tests, not internal votes or brand comparisons.
+
+### Design moves to reuse
+
+- Keep top-level categories visible on mobile commerce when many shoppers arrive without a precise target.
+- Count the taps needed to reach key subcategories as a cost.
+- Agree journeys, variants, and success metrics before testing.
+- Treat staff polls and guerrilla tests as inconclusive for revenue-critical navigation.
+- Report revenue, conversion, order value, and category engagement together.
+
+### Red flags to catch
+
+- A navigation change is justified by what premium brands do, without commerce data.
+- Search is expanded to compensate for hidden categories.
+- Extra test rounds absorb stakeholder resistance instead of answering a new question.
+- Headline savings are projections with no stated method or significance.
+
+Evidence on the page: across three live tests, the hidden menu lowered revenue by about 9% and reduced category taps; the larger annual figure is a projection.
+
+## Case 5: Founding a research function
+
+Source: https://www.joependlebury.com/work/founding-ux-research-function-fintech/
+
+### Core lesson
+
+Verify instrumentation before diagnosing a funnel. A start event that fired on page load counted every visitor as an applicant and created a 72-point gap between two analytics tools.
+
+### Design moves to reuse
+
+- Cross-check funnel steps in two analytics sources before trusting a drop-off, and confirm start events fire on interaction, not on load.
+- Prioritize audits by the gap between spend and completion.
+- Tag insights by touchpoint, impact area, evidence strength, and recommended action; log single-source findings at lower strength instead of dropping them.
+- Triage usability findings into act now and later.
+- Package findings in formats stakeholders actually consume, such as short audio or brief summaries, when long reports go unread.
+- Keep the insight repository maintainable by non-researchers and queryable by AI.
+
+### Red flags to catch
+
+- Funnel numbers differ wildly between tools.
+- Interviews run without objectives, guides, or consent.
+- Research exists only as long reports.
 
 ## Combined heuristics
 
@@ -170,3 +239,17 @@ Design around the cost of interruption. In clinical, industrial, or operational 
 ### Impact reporting
 
 Report impact with time horizons. Engagement can move in days; returns, cancellations, support demand, and safety outcomes may take longer and require stronger controls to attribute confidently.
+
+### Instrumentation and experimentation
+
+Validate event definitions before diagnosing funnels. Agree metrics before an A/B test, report effect sizes with sample and duration, and separate realized results from projections.
+
+### AI-assisted research
+
+Source: https://www.joependlebury.com/ai-in-ux-strategy/
+
+- Decide where AI is and is not used before opening tools; keep it out of live interviews, final recommendations, and prioritization.
+- Strip personal data, use one participant per AI conversation, and check every output against raw data; expect a meaningful share to need correction.
+- Write your own ideas before prompting to avoid anchoring, then use AI to stress-test framings.
+- Open every AI research citation before using it; deep-research tools can fabricate sources.
+- Timebox generated concept visuals so refinement does not replace time with users.
